@@ -125,7 +125,7 @@ function cake(){const sh=S.c==='#6B3F35'?'#4E2C24':'#00000014';let g='<ellipse c
  if(S.d===0)g+=[0,1,2].map(k=>`<circle cx="${130+k*20}" cy="${top-8}" r="9" fill="#E23A5B"/>`).join('');
  if(S.d===1)g+=[0,1,2].map(k=>`<g transform="translate(${125+k*25} ${top-10})">${[0,72,144,216,288].map(a=>`<ellipse rx="5" ry="9" transform="rotate(${a}) translate(0 -7)" fill="#fff"/>`).join('')}<circle r="4" fill="#F6C343"/></g>`).join('');
  if(S.d===2)g+=`<text x="150" y="${top+ (S.t===1?40:30)}" text-anchor="middle" font-family="Yeseva One" font-size="20" fill="${S.c==='#6B3F35'?'#fff':'#4A2C32'}">С днём рождения!</text>`;
- $('cake').innerHTML=g;const y0=top-60,sz=296-y0;$('cake').setAttribute('viewBox',`${150-sz/2} ${y0} ${sz} ${sz}`);const p=TP[S.t]+FP[S.f]*S.t+DP[S.d];
+ $('cake').innerHTML=g;const sz=Math.max(296-(top-60),250),y0=296-sz;$('cake').setAttribute('viewBox',`${150-sz/2} ${y0} ${sz} ${sz}`);const p=TP[S.t]+FP[S.f]*S.t+DP[S.d];
  $('pr').textContent=p.toLocaleString('ru-RU')+' RSD';$('sum').textContent=`Ваш торт: ${S.t} ${S.t==1?'ярус':'яруса'}, ${FL[S.f]} — ${p.toLocaleString('ru-RU')} RSD`}
 document.querySelectorAll('[data-o]').forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const o=g.dataset.o;S[o]=o==='c'?b.dataset.v:+b.dataset.v;cake()});
 cake();
