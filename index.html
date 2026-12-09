@@ -20,7 +20,7 @@ p{margin:0}a{color:inherit}
 header .w{display:flex;justify-content:space-between;align-items:center;height:80px}
 .logo{font-family:'Yeseva One';font-size:30px;text-decoration:none;color:var(--rose-d)}
 header nav{display:flex;gap:28px;font-weight:700;font-size:15px}header nav a{text-decoration:none}header nav a:hover{color:var(--rose-d)}
-.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:30px 0 70px}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding-top:30px;padding-bottom:70px}
 .hero h1{font-size:clamp(44px,6vw,86px)}
 .hero h1 em{font-style:normal;color:var(--rose-d)}
 .hero p{font-size:20px;color:var(--mut);margin:24px 0 34px;max-width:460px}
@@ -58,6 +58,20 @@ section{padding:90px 0}
 .mi .im svg{width:70%}
 .mi h3{font-size:22px}.mi p{color:var(--mut);font-size:14px;margin:6px 0 10px}
 .mi b{font-weight:800}
+.hph{position:absolute;inset:7%;border-radius:50%;overflow:hidden;box-shadow:0 30px 60px rgba(226,125,151,.35)}
+.hph img,.hmac img,.mi .im img{width:100%;height:100%;object-fit:cover;display:block}
+.hmac{position:absolute;right:-2%;bottom:6%;width:30%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--bg);z-index:2}
+.hst{position:absolute;left:-2%;top:12%;background:#fff;border-radius:22px;padding:14px 20px;font-size:14px;color:var(--mut);box-shadow:0 14px 30px rgba(74,44,50,.12);z-index:2;transform:rotate(-6deg)}
+.hst b{color:var(--ink);font-size:18px}
+.mi .im{padding:8px;overflow:hidden}.mi .im img{border-radius:16px;transition:transform .6s}.mi:hover .im img{transform:scale(1.05)}
+.kit{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.kit .ph2{position:relative;height:560px}
+.kit .ph2 div{position:absolute;overflow:hidden}
+.kit .ph2 img{width:100%;height:100%;object-fit:cover}
+.kit .a1{left:0;top:0;width:62%;height:86%;border-radius:200px 200px 30px 30px}
+.kit .a2{right:0;bottom:0;width:48%;height:56%;border-radius:30px 30px 200px 200px;border:10px solid var(--bg)}
+.kit h2{font-size:clamp(34px,4vw,56px);margin-bottom:20px}.kit p{color:var(--mut);font-size:18px;margin-bottom:14px}
+.kit .sig{font-family:inherit;font-size:28px;color:var(--rose-d);margin-top:20px}
 .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .feat div{text-align:center;padding:20px}
 .feat .ic{width:84px;height:84px;margin:0 auto 18px;border-radius:30px;display:grid;place-items:center;font-size:36px}
@@ -70,7 +84,7 @@ input:focus,textarea:focus{border-color:var(--rose-d)}
 .ok{display:none;background:#fff;border-radius:26px;padding:30px;text-align:center}.ok h3{font-size:32px;color:var(--rose-d)}
 footer{padding:36px 0;text-align:center;color:var(--mut);font-size:14px}
 .rv{opacity:0;transform:translateY(24px) scale(.98);transition:.7s cubic-bezier(.3,1.3,.5,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:900px){header nav{display:none}.hero,.cons,.order{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.cons,.order{padding:22px;border-radius:28px}.hcake{max-width:420px;margin:0 auto}section{padding:60px 0}}
+@media(max-width:900px){.kit{grid-template-columns:1fr;gap:30px}.kit .ph2{height:420px}.hmac{right:2%}.hst{left:2%}header nav{display:none}.hero,.cons,.order{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.cons,.order{padding:22px;border-radius:28px}.hcake{max-width:420px;width:100%;margin:0 auto}section{padding:60px 0}}
 </style>
 </head>
 <body>
@@ -80,7 +94,7 @@ footer{padding:36px 0;text-align:center;color:var(--mut);font-size:14px}
   <div><h1>Торты, которые <em>съедают первыми</em></h1><p>Печём на заказ в Нови-Саде: на день рождения, свадьбу или просто потому что хочется. Натуральные сливки, без маргарина.</p>
   <div class="acts"><a class="btn" href="#make">Собрать свой торт</a><a class="btn l" href="#menu">Смотреть меню</a></div></div>
   <div class="hcake rv"><div class="dots" aria-hidden="true"><span style="width:24px;height:24px;background:var(--mint);left:8%;top:20%"></span><span style="width:16px;height:16px;background:var(--lav);right:10%;top:12%;animation-delay:-1s"></span><span style="width:30px;height:30px;background:#fff;right:4%;bottom:24%;animation-delay:-2s"></span></div>
-  <svg viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="176" rx="80" ry="10" fill="#E27D97" opacity=".25"/><rect x="30" y="120" width="140" height="54" rx="12" fill="#FFF9E8"/><path d="M30 132 q10 12 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="#F7B4C3" stroke="#F7B4C3" stroke-width="6"/><rect x="50" y="76" width="100" height="48" rx="10" fill="#F7B4C3"/><path d="M50 86 q8 10 16 0 t17 0 t17 0 t17 0 t17 0 t16 0" fill="#fff" stroke="#fff" stroke-width="5"/><circle cx="100" cy="64" r="12" fill="#E23A5B"/><path d="M100 52 q4 -10 10 -12" stroke="#5E8C5A" stroke-width="3" fill="none"/><g fill="#BFE6D6"><circle cx="60" cy="150" r="5"/><circle cx="100" cy="155" r="5"/><circle cx="140" cy="150" r="5"/></g></svg></div>
+  <div class="hph"><img src="img/p6.webp" alt="Торт со свечами"></div><div class="hmac"><img src="img/p22.webp" alt=""></div><div class="hst">Свежие<br><b>каждое утро</b></div></div>
 </div>
 <div class="wave"></div>
 <div class="sec" id="make"><div class="w">
@@ -102,6 +116,10 @@ footer{padding:36px 0;text-align:center;color:var(--mut);font-size:14px}
   <div class="menu" id="mn"></div>
 </div></section>
 
+<section style="padding-top:0"><div class="w kit">
+  <div class="ph2 rv"><div class="a1"><img src="img/p16.webp" alt="Кондитер за работой" loading="lazy"></div><div class="a2"><img src="img/p12.webp" alt="Крем на шоколадный бисквит" loading="lazy"></div></div>
+  <div class="rv"><h2>Маленькая кухня, большие торты</h2><p>Нас трое: кондитер, декоратор и курьер. Печём в домашнем цехе на Лимане — каждый торт собираем в день доставки, чтобы крем был свежим.</p><p>Принимаем не больше 8 заказов в день, поэтому лучше бронировать дату заранее.</p><div class="sig">— Аня, кондитер</div></div>
+</div></section>
 <section style="padding-top:0"><div class="w"><div class="feat">
   <div class="rv"><div class="ic" style="background:var(--mint)">🥛</div><h3>Натуральные сливки</h3><p>Только сливочное масло, сливки 33% и бельгийский шоколад.</p></div>
   <div class="rv"><div class="ic" style="background:var(--lav)">🚗</div><h3>Доставка в коробке</h3><p>Привезём по Нови-Саду в термобоксе. Бесплатно от 6 000 RSD.</p></div>
@@ -129,8 +147,8 @@ function cake(){const sh=S.c==='#6B3F35'?'#4E2C24':'#00000014';let g='<ellipse c
  $('pr').textContent=p.toLocaleString('ru-RU')+' RSD';$('sum').textContent=`Ваш торт: ${S.t} ${S.t==1?'ярус':'яруса'}, ${FL[S.f]} — ${p.toLocaleString('ru-RU')} RSD`}
 document.querySelectorAll('[data-o]').forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const o=g.dataset.o;S[o]=o==='c'?b.dataset.v:+b.dataset.v;cake()});
 cake();
-const M=[['Красный бархат','#F7B4C3','#C2324F','Крем-чиз, 1,5 кг',4200],['Наполеон','#FFF9E8','#E9C98B','Заварной крем',3600],['Павлова','#D9CCF5','#fff','Безе и ягоды',2900],['Эклеры ×6','#BFE6D6','#6B3F35','Ваниль, кофе, малина',1800]];
-$('mn').innerHTML=M.map(([n,bg,c,d,p])=>`<div class="mi rv"><div class="im" style="background:${bg}"><svg viewBox="0 0 100 80"><ellipse cx="50" cy="72" rx="40" ry="5" fill="#4A2C32" opacity=".1"/><path d="M14 40 h72 v26 q0 6-6 6 h-60 q-6 0-6-6z" fill="${c}"/><path d="M14 40 q36 -26 72 0z" fill="${c}" opacity=".8"/><path d="M14 46 q6 6 12 0 t12 0 t12 0 t12 0 t12 0 t12 0" stroke="#fff" stroke-width="3" fill="none"/><circle cx="50" cy="24" r="6" fill="#E23A5B"/></svg></div><h3>${n}</h3><p>${d}</p><b>${p.toLocaleString('ru-RU')} RSD</b></div>`).join('');
+const M=[['Морковный','#F7B4C3','p0','Крем-чиз и орехи, 1,5 кг',4200],['Ягодный','#FFF9E8','p9','Бисквит, вишня, сливки',3600],['Свадебный','#D9CCF5','p10','Мастика и живые цветы',9900],['Макарон ×12','#BFE6D6','p22','Малина, фисташка, ваниль',1800]];
+$('mn').innerHTML=M.map(([n,bg,c,d,p])=>`<div class="mi rv"><div class="im" style="background:${bg}"><img src="img/${c}.webp" alt="${n}" loading="lazy"></div><h3>${n}</h3><p>${d}</p><b>${p.toLocaleString('ru-RU')} RSD</b></div>`).join('');
 const d=new Date();d.setDate(d.getDate()+3);$('dt').min=d.toISOString().slice(0,10);
 $('f').onsubmit=e=>{e.preventDefault();let ok=true;e.target.querySelectorAll('[required]').forEach(i=>{const b=!i.value.trim();i.style.borderColor=b?'#E23A5B':'';if(b)ok=false});if(ok){e.target.style.display='none';$('ok').style.display='block'}};
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
