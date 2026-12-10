@@ -4,155 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Зефир — торты на заказ в Нови-Саде</title>
-<meta name="description" content="Авторские торты и десерты на заказ. Соберите свой торт онлайн и узнайте цену.">
+<meta name="description" content="Торты на заказ в Нови-Саде: соберите свой торт онлайн — ярусы, начинка, цвет крема и декор. Натуральные сливки, без маргарина.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect x=%224%22 y=%2214%22 width=%2224%22 height=%2214%22 rx=%224%22 fill=%22%23F7B4C3%22/%3E%3Ccircle cx=%2216%22 cy=%2210%22 r=%224%22 fill=%22%23E23A5B%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#FFF4F1;--ink:#4A2C32;--mut:#94737A;--rose:#F7B4C3;--rose-d:#E27D97;--mint:#BFE6D6;--lav:#D9CCF5;--cream:#FFF9E8;--line:#F3D9D3}
-*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Nunito,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;margin:0;line-height:1.08}
-p{margin:0}a{color:inherit}
-.w{max-width:1180px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;background:var(--rose-d);color:#fff;font:800 16px Nunito;text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 24px rgba(226,125,151,.35);transition:transform .2s}
-.btn:hover{transform:translateY(-2px) scale(1.02)}
-.btn.l{background:#fff;color:var(--ink);box-shadow:none;border:2px solid var(--line)}
-header .w{display:flex;justify-content:space-between;align-items:center;height:80px}
-.logo{font-family:'Yeseva One';font-size:30px;text-decoration:none;color:var(--rose-d)}
-header nav{display:flex;gap:28px;font-weight:700;font-size:15px}header nav a{text-decoration:none}header nav a:hover{color:var(--rose-d)}
-.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding-top:30px;padding-bottom:70px}
-.hero h1{font-size:clamp(44px,6vw,86px)}
-.hero h1 em{font-style:normal;color:var(--rose-d)}
-.hero p{font-size:20px;color:var(--mut);margin:24px 0 34px;max-width:460px}
-.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
-.hcake{position:relative;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 60%,#fff 0,var(--rose) 70%);display:grid;place-items:center}
-.hcake svg{width:78%}
-.dots span{position:absolute;border-radius:50%;animation:b 4s ease-in-out infinite alternate}
-@keyframes b{to{transform:translateY(-14px)}}
-.wave{height:40px;background:radial-gradient(circle at 20px -10px,transparent 28px,var(--cream) 29px) 0 0/40px 40px repeat-x}
-.sec{background:var(--cream);padding:70px 0 90px}
-section{padding:90px 0}
-.st{font-size:clamp(36px,4.6vw,62px);text-align:center;margin-bottom:14px}
-.sd{text-align:center;color:var(--mut);max-width:560px;margin:0 auto 46px}
-/* конструктор */
-.cons{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:#fff;border-radius:40px;padding:44px;box-shadow:0 30px 70px rgba(74,44,50,.08)}
-.stage{background:var(--bg);border-radius:30px;aspect-ratio:1;display:grid;place-items:end center;padding:30px;position:relative}
-.stage svg{width:100%;height:100%}
-.stage .tier{transition:all .4s cubic-bezier(.3,1.4,.5,1)}
-.opt h4{font:800 14px Nunito;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin:0 0 10px}
-.opt{margin-bottom:22px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{font:700 15px Nunito;padding:10px 16px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:.15s}
-.chips button.on{border-color:var(--rose-d);background:var(--rose-d);color:#fff}
-.sw{display:flex;gap:10px}
-.sw button{width:40px;height:40px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--line);cursor:pointer}
-.sw button.on{box-shadow:0 0 0 3px var(--rose-d)}
-.price{display:flex;justify-content:space-between;align-items:center;padding-top:20px;border-top:2px dashed var(--line);gap:16px;flex-wrap:wrap}
-.price b{font-family:'Yeseva One';font-size:40px;font-weight:400}
-.price small{display:block;color:var(--mut);font-size:14px}
-/* меню */
-.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.mi{background:#fff;border-radius:28px;padding:20px;text-align:center;transition:transform .3s}
-.mi:hover{transform:translateY(-6px) rotate(-1deg)}
-.mi .im{aspect-ratio:1;border-radius:22px;display:grid;place-items:center;margin-bottom:14px}
-.mi .im svg{width:70%}
-.mi h3{font-size:22px}.mi p{color:var(--mut);font-size:14px;margin:6px 0 10px}
-.mi b{font-weight:800}
-.hph{position:absolute;inset:7%;border-radius:50%;overflow:hidden;box-shadow:0 30px 60px rgba(226,125,151,.35)}
-.hph img,.hmac img,.mi .im img{width:100%;height:100%;object-fit:cover;display:block}
-.hmac{position:absolute;right:-2%;bottom:6%;width:30%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--bg);z-index:2}
-.hst{position:absolute;left:-2%;top:12%;background:#fff;border-radius:22px;padding:14px 20px;font-size:14px;color:var(--mut);box-shadow:0 14px 30px rgba(74,44,50,.12);z-index:2;transform:rotate(-6deg)}
-.hst b{color:var(--ink);font-size:18px}
-.mi .im{padding:8px;overflow:hidden}.mi .im img{border-radius:16px;transition:transform .6s}.mi:hover .im img{transform:scale(1.05)}
-.kit{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
-.kit .ph2{position:relative;height:560px}
-.kit .ph2 div{position:absolute;overflow:hidden}
-.kit .ph2 img{width:100%;height:100%;object-fit:cover}
-.kit .a1{left:0;top:0;width:62%;height:86%;border-radius:200px 200px 30px 30px}
-.kit .a2{right:0;bottom:0;width:48%;height:56%;border-radius:30px 30px 200px 200px;border:10px solid var(--bg)}
-.kit h2{font-size:clamp(34px,4vw,56px);margin-bottom:20px}.kit p{color:var(--mut);font-size:18px;margin-bottom:14px}
-.kit .sig{font-family:inherit;font-size:28px;color:var(--rose-d);margin-top:20px}
-.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.feat div{text-align:center;padding:20px}
-.feat .ic{width:84px;height:84px;margin:0 auto 18px;border-radius:30px;display:grid;place-items:center;font-size:36px}
-.feat h3{font-size:24px;margin-bottom:8px}.feat p{color:var(--mut)}
-.order{display:grid;grid-template-columns:1fr 1fr;gap:40px;background:var(--rose);border-radius:40px;padding:50px}
-.order h2{font-size:clamp(34px,4vw,54px)}
-form{display:grid;gap:12px}
-input,textarea{font:600 16px Nunito;padding:16px 20px;border-radius:20px;border:2px solid transparent;background:#fff;color:var(--ink);outline:none}
-input:focus,textarea:focus{border-color:var(--rose-d)}
-.ok{display:none;background:#fff;border-radius:26px;padding:30px;text-align:center}.ok h3{font-size:32px;color:var(--rose-d)}
-footer{padding:36px 0;text-align:center;color:var(--mut);font-size:14px}
-.rv{opacity:0;transform:translateY(24px) scale(.98);transition:.7s cubic-bezier(.3,1.3,.5,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:900px){.kit{grid-template-columns:1fr;gap:30px}.kit .ph2{height:420px}.hmac{right:2%}.hst{left:2%}header nav{display:none}.hero,.cons,.order{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.cons,.order{padding:22px;border-radius:28px}.hcake{max-width:420px;width:100%;margin:0 auto}section{padding:60px 0}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="js/kit.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="w"><a class="logo" href="#">Зефир</a><nav><a href="#make">Собрать торт</a><a href="#menu">Меню</a><a href="#order">Заказ</a></nav><a class="btn l" href="#order" style="padding:10px 20px">Заказать</a></div></header>
-<main>
-<div class="w hero">
-  <div><h1>Торты, которые <em>съедают первыми</em></h1><p>Печём на заказ в Нови-Саде: на день рождения, свадьбу или просто потому что хочется. Натуральные сливки, без маргарина.</p>
-  <div class="acts"><a class="btn" href="#make">Собрать свой торт</a><a class="btn l" href="#menu">Смотреть меню</a></div></div>
-  <div class="hcake rv"><div class="dots" aria-hidden="true"><span style="width:24px;height:24px;background:var(--mint);left:8%;top:20%"></span><span style="width:16px;height:16px;background:var(--lav);right:10%;top:12%;animation-delay:-1s"></span><span style="width:30px;height:30px;background:#fff;right:4%;bottom:24%;animation-delay:-2s"></span></div>
-  <div class="hph"><img src="img/p6.webp" alt="Торт со свечами"></div><div class="hmac"><img src="img/p22.webp" alt=""></div><div class="hst">Свежие<br><b>каждое утро</b></div></div>
+
+<div class="pl" id="pl" aria-hidden="true">
+  <div class="pl-c" id="plc"><p class="pl-t">Взбиваем крем<span id="pld">…</span></p>
+    <svg class="pl-drip" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 0 H1200 V40 C1180 40 1176 90 1160 90 C1144 90 1142 40 1120 40 C1060 40 1050 70 1035 70 C1020 70 1018 40 990 40 C930 40 925 110 905 110 C885 110 884 40 860 40 C790 40 788 64 772 64 C756 64 752 40 730 40 C660 40 655 100 636 100 C617 100 614 40 590 40 C520 40 516 76 500 76 C484 76 480 40 456 40 C390 40 384 104 364 104 C344 104 342 40 318 40 C250 40 246 70 230 70 C214 70 210 40 186 40 C120 40 116 96 96 96 C76 96 74 40 50 40 C30 40 20 40 0 40 Z"/></svg>
+  </div>
 </div>
-<div class="wave"></div>
-<div class="sec" id="make"><div class="w">
-  <h2 class="st rv">Соберите свой торт</h2><p class="sd rv">Выберите ярусы, начинку и цвет — цена посчитается сразу. Эскиз пришлём перед выпечкой.</p>
-  <div class="cons rv">
-    <div class="stage"><svg id="cake" viewBox="0 0 300 300"></svg></div>
-    <div>
-      <div class="opt"><h4>Ярусы</h4><div class="chips" data-o="t"><button class="on" data-v="1">1 ярус · 1,5 кг</button><button data-v="2">2 яруса · 3 кг</button><button data-v="3">3 яруса · 5 кг</button></div></div>
-      <div class="opt"><h4>Начинка</h4><div class="chips" data-o="f"><button class="on" data-v="0">Ваниль-клубника</button><button data-v="1">Шоколад-вишня</button><button data-v="2">Фисташка-малина</button><button data-v="3">Медовик</button></div></div>
-      <div class="opt"><h4>Цвет крема</h4><div class="sw" data-o="c"><button class="on" data-v="#F7B4C3" style="background:#F7B4C3" aria-label="розовый"></button><button data-v="#BFE6D6" style="background:#BFE6D6" aria-label="мятный"></button><button data-v="#D9CCF5" style="background:#D9CCF5" aria-label="лавандовый"></button><button data-v="#FFF9E8" style="background:#FFF9E8" aria-label="сливочный"></button><button data-v="#6B3F35" style="background:#6B3F35" aria-label="шоколадный"></button></div></div>
-      <div class="opt"><h4>Декор</h4><div class="chips" data-o="d"><button class="on" data-v="0">Ягоды</button><button data-v="1">Цветы</button><button data-v="2">Надпись</button></div></div>
-      <div class="price"><div><small>Итого</small><b id="pr">4 500 RSD</b></div><a class="btn" href="#order" id="toOrder">Оформить</a></div>
+<div class="k-bar"></div><div class="k-grain"></div>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top">Зефир<i>·</i></a>
+  <nav><a href="#born">Как печём</a><a href="#make">Собрать торт</a><a href="#menu">Меню</a><a href="#kitchen">О нас</a></nav>
+  <a class="btn sm" href="#order" data-mag><span>Заказать</span></a>
+</header>
+
+<main id="top">
+<!-- ГЕРОЙ -->
+<section class="hero" id="hero">
+  <div class="spr" id="spr" aria-hidden="true"></div>
+  <div class="hero-t">
+    <p class="hero-k">Кондитерская · Нови-Сад · с 2019</p>
+    <h1 class="hero-h" id="hh">Торты, которые <em>съедают первыми</em></h1>
+    <p class="hero-p">Печём на заказ: на день рождения, свадьбу или просто потому что хочется. Натуральные сливки, без маргарина.</p>
+    <div class="hero-a"><a class="btn" href="#make" data-mag><span>Собрать свой торт</span><i>→</i></a><a class="lnk" href="#menu">Смотреть меню</a></div>
+  </div>
+  <div class="hero-v" id="hv">
+    <div class="hv-arch"><img src="img/p6.webp" alt="Торт со свечами и посыпкой"></div>
+    <div class="hv-mac" data-d="1.6"><img src="img/p22.webp" alt=""></div>
+    <div class="hv-st" data-d="-1"><svg viewBox="0 0 160 160" aria-hidden="true"><defs><path id="cr" d="M80 80 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs><text><textPath href="#cr">свежие каждое утро ✿ свежие каждое утро ✿</textPath></text></svg><b>🎂</b></div>
+    <span class="hv-dot d1" data-d="2"></span><span class="hv-dot d2" data-d="-1.4"></span><span class="hv-dot d3" data-d="1"></span>
+  </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div data-marquee data-speed="36"><div class="mq-t"><span>Сливки 33% ✿ Бельгийский шоколад ✿ Ягоды с рынка ✿ Без маргарина ✿ Эскиз до выпечки ✿&nbsp;</span><span>Сливки 33% ✿ Бельгийский шоколад ✿ Ягоды с рынка ✿ Без маргарина ✿ Эскиз до выпечки ✿&nbsp;</span></div></div></div>
+
+<!-- КАК РОЖДАЕТСЯ ТОРТ: собирается при прокрутке -->
+<section class="born" id="born">
+  <div class="bn-pin">
+    <div class="bn-l">
+      <p class="kick">Как рождается торт</p>
+      <h2 class="h2" data-split>Слой за&nbsp;слоем — <em>только руками</em></h2>
+      <ol class="bn-s" id="bns">
+        <li><b>01</b><div><h3>Бисквит</h3><p>На сливочном масле и деревенских яйцах. Отдыхает ночь перед сборкой.</p></div></li>
+        <li><b>02</b><div><h3>Крем</h3><p>Сливки 33% и маскарпоне — взбиваем в день сборки.</p></div></li>
+        <li><b>03</b><div><h3>Начинка</h3><p>Ягоды с рынка на Лимане, конфитюр варим сами.</p></div></li>
+        <li><b>04</b><div><h3>Покрытие</h3><p>Нежный крем-чиз и шоколадные подтёки на ганаше.</p></div></li>
+        <li><b>05</b><div><h3>Декор</h3><p>Свежие ягоды и свеча — уже в день доставки.</p></div></li>
+      </ol>
+    </div>
+    <div class="bn-v">
+      <svg class="bc" id="bc" viewBox="0 0 400 420" aria-label="Торт собирается слой за слоем">
+        <defs>
+          <pattern id="crumb" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.4" fill="#D9A866"/><circle cx="10" cy="10" r="1.1" fill="#D9A866"/></pattern>
+          <clipPath id="frc"><rect id="frr" x="40" y="190" width="320" height="0"/></clipPath>
+        </defs>
+        <ellipse class="plate" cx="200" cy="366" rx="178" ry="20"/>
+        <ellipse cx="200" cy="360" rx="150" ry="10" fill="#4A2C32" opacity=".08"/>
+        <g class="ly ly1"><rect x="60" y="300" width="280" height="56" rx="12" fill="#F3D19C"/><rect x="60" y="300" width="280" height="56" rx="12" fill="url(#crumb)"/></g>
+        <g class="ly ly2"><rect x="60" y="284" width="280" height="18" rx="9" fill="#FFF9E8"/></g>
+        <g class="ly ly3"><rect x="60" y="266" width="280" height="20" rx="8" fill="#E23A5B"/><circle cx="96" cy="276" r="6" fill="#B81F42"/><circle cx="150" cy="274" r="5" fill="#B81F42"/><circle cx="214" cy="277" r="6" fill="#B81F42"/><circle cx="276" cy="275" r="5" fill="#B81F42"/><circle cx="318" cy="276" r="4" fill="#B81F42"/></g>
+        <g class="ly ly4"><rect x="60" y="214" width="280" height="54" rx="12" fill="#F3D19C"/><rect x="60" y="214" width="280" height="54" rx="12" fill="url(#crumb)"/><rect x="60" y="200" width="280" height="16" rx="8" fill="#FFF9E8"/></g>
+        <g clip-path="url(#frc)"><rect x="52" y="192" width="296" height="168" rx="22" fill="#F7B4C3"/><path d="M52 270 h296" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="0 18" opacity=".9"/></g>
+        <path class="drip" id="drip" d="M52 214 C52 200 62 192 76 192 H324 C338 192 348 200 348 214 V222 C340 222 338 248 330 248 C322 248 322 222 312 222 H286 C278 222 278 262 268 262 C258 262 258 222 248 222 H214 C206 222 206 240 198 240 C190 240 190 222 182 222 H150 C142 222 142 270 132 270 C122 270 122 222 114 222 H92 C84 222 84 244 76 244 C68 244 68 222 60 222 H52 Z" fill="#6B3F35"/>
+        <g class="berries" id="ber"><circle cx="120" cy="184" r="13" fill="#E23A5B"/><circle cx="160" cy="180" r="12" fill="#C9284B"/><circle cx="244" cy="180" r="12" fill="#E23A5B"/><circle cx="284" cy="184" r="13" fill="#C9284B"/><path d="M180 186 l8 -16 l8 16 z" fill="#3E8E5E"/><path d="M212 186 l8 -16 l8 16 z" fill="#3E8E5E"/></g>
+        <g class="candle" id="cnd"><rect x="194" y="120" width="12" height="66" rx="4" fill="#BFE6D6"/><path d="M194 136 l12 -8 M194 152 l12 -8 M194 168 l12 -8" stroke="#fff" stroke-width="3"/><path class="flame" id="flm" d="M200 92 C210 104 212 112 206 118 C202 122 198 122 194 118 C188 112 190 104 200 92 Z" fill="#F6C343"/><path d="M200 104 C204 110 204 114 201 116 C199 117 197 116 196 114 C195 111 197 108 200 104 Z" fill="#fff" opacity=".8"/></g>
+      </svg>
+      <div class="bn-tag" id="bnt">Бисквит</div>
     </div>
   </div>
-</div></div>
+</section>
 
-<section id="menu"><div class="w">
-  <h2 class="st rv">Хиты меню</h2><p class="sd rv">Готовые торты и десерты — можно заказать за 2 дня.</p>
-  <div class="menu" id="mn"></div>
-</div></section>
+<!-- КОНСТРУКТОР -->
+<section class="make" id="make">
+  <div class="mk-h"><p class="kick">Конструктор</p><h2 class="h2" data-split>Соберите <em>свой</em> торт</h2><p class="sd" data-up>Ярусы, начинка, цвет и декор — цена считается сразу. Эскиз пришлём перед выпечкой.</p></div>
+  <div class="cons">
+    <div class="stage" id="stage"><svg id="cake" viewBox="0 0 300 300" aria-label="Ваш торт"></svg><span class="stage-p" id="stp">4 500 RSD</span></div>
+    <div class="opts">
+      <div class="opt"><h4>Ярусы</h4><div class="chips" data-o="t"><button class="on" data-v="1">1 ярус · 1,5 кг</button><button data-v="2">2 яруса · 3 кг</button><button data-v="3">3 яруса · 5 кг</button></div></div>
+      <div class="opt"><h4>Начинка</h4><div class="chips" data-o="f"><button class="on" data-v="0">Ваниль-клубника</button><button data-v="1">Шоколад-вишня</button><button data-v="2">Фисташка-малина</button><button data-v="3">Медовик</button></div></div>
+      <div class="opt"><h4>Цвет крема</h4><div class="sw" data-o="c"><button class="on" data-v="#F7B4C3" style="--c:#F7B4C3" aria-label="Розовый"></button><button data-v="#BFE6D6" style="--c:#BFE6D6" aria-label="Мятный"></button><button data-v="#D9CCF5" style="--c:#D9CCF5" aria-label="Лавандовый"></button><button data-v="#FFF9E8" style="--c:#FFF9E8" aria-label="Сливочный"></button><button data-v="#6B3F35" style="--c:#6B3F35" aria-label="Шоколадный"></button></div></div>
+      <div class="opt"><h4>Декор</h4><div class="chips" data-o="d"><button class="on" data-v="0">Ягоды</button><button data-v="1">Цветы</button><button data-v="2">Надпись</button></div></div>
+      <div class="price"><div><small>Итого</small><b id="pr">4 500</b><span> RSD</span></div><a class="btn" href="#order" data-mag><span>Оформить</span><i>→</i></a></div>
+    </div>
+  </div>
+</section>
 
-<section style="padding-top:0"><div class="w kit">
-  <div class="ph2 rv"><div class="a1"><img src="img/p16.webp" alt="Кондитер за работой" loading="lazy"></div><div class="a2"><img src="img/p12.webp" alt="Крем на шоколадный бисквит" loading="lazy"></div></div>
-  <div class="rv"><h2>Маленькая кухня, большие торты</h2><p>Нас трое: кондитер, декоратор и курьер. Печём в домашнем цехе на Лимане — каждый торт собираем в день доставки, чтобы крем был свежим.</p><p>Принимаем не больше 8 заказов в день, поэтому лучше бронировать дату заранее.</p><div class="sig">— Аня, кондитер</div></div>
-</div></section>
-<section style="padding-top:0"><div class="w"><div class="feat">
-  <div class="rv"><div class="ic" style="background:var(--mint)">🥛</div><h3>Натуральные сливки</h3><p>Только сливочное масло, сливки 33% и бельгийский шоколад.</p></div>
-  <div class="rv"><div class="ic" style="background:var(--lav)">🚗</div><h3>Доставка в коробке</h3><p>Привезём по Нови-Саду в термобоксе. Бесплатно от 6 000 RSD.</p></div>
-  <div class="rv"><div class="ic" style="background:var(--rose)">✏️</div><h3>Эскиз заранее</h3><p>Нарисуем дизайн и согласуем до выпечки — без сюрпризов.</p></div>
-</div></div></section>
+<!-- МЕНЮ -->
+<section class="menu" id="menu">
+  <div class="mn-h"><p class="kick">Витрина</p><h2 class="h2" data-split>Хиты меню</h2><p class="sd" data-up>Готовые торты и десерты — можно заказать за 2 дня.</p></div>
+  <div class="mn" id="mn"></div>
+</section>
 
-<section id="order" style="padding-top:0"><div class="w"><div class="order rv">
-  <div><h2>Оформить заказ</h2><p style="margin-top:16px" id="sum">Ваш торт: 1 ярус, ваниль-клубника — 4 500 RSD</p><p style="margin-top:12px;color:var(--ink);opacity:.7">Заказы принимаем минимум за 3 дня. Предоплата 30%.</p></div>
-  <div><form id="f" novalidate><input placeholder="Имя*" required><input placeholder="Телефон / Viber*" required><input type="date" id="dt" required><textarea rows="2" placeholder="Повод, надпись, пожелания"></textarea><button class="btn" type="submit">Отправить заказ</button></form>
-  <div class="ok" id="ok"><h3>Ура! 🎂</h3><p>Заказ принят. Пришлём эскиз и реквизиты для предоплаты в течение дня.</p></div></div>
-</div></div></section>
+<!-- КУХНЯ -->
+<section class="kitchen" id="kitchen">
+  <div class="kt-ph">
+    <figure class="a1" data-img><img src="img/p16.webp" alt="Кондитер за работой" loading="lazy"></figure>
+    <figure class="a2" data-img="left"><img src="img/p12.webp" alt="Крем на шоколадный бисквит" loading="lazy"></figure>
+    <span class="kt-b">8 тортов<br>в день — максимум</span>
+  </div>
+  <div class="kt-t">
+    <p class="kick">О нас</p>
+    <h2 class="h2" data-split>Маленькая кухня, <em>большие торты</em></h2>
+    <p data-up>Нас трое: кондитер, декоратор и курьер. Печём в домашнем цехе на Лимане — каждый торт собираем в день доставки, чтобы крем был свежим.</p>
+    <p data-up>Принимаем не больше 8 заказов в день, поэтому лучше бронировать дату заранее.</p>
+    <svg class="sig" viewBox="0 0 260 70" aria-label="Подпись: Аня, кондитер"><text x="4" y="50" id="sig">— Аня, кондитер</text></svg>
+  </div>
+</section>
+
+<section class="feat" id="feat">
+  <article><span class="ic" style="--c:var(--mint)">🥛</span><h3>Натуральные сливки</h3><p>Только сливочное масло, сливки 33% и бельгийский шоколад.</p></article>
+  <article><span class="ic" style="--c:var(--lav)">🚗</span><h3>Доставка в термобоксе</h3><p>По Нови-Саду бесплатно от 6 000 RSD. Привезём ровно к празднику.</p></article>
+  <article><span class="ic" style="--c:var(--rose)">✏️</span><h3>Эскиз заранее</h3><p>Нарисуем дизайн и согласуем до выпечки — без сюрпризов.</p></article>
+</section>
+
+<!-- ЗАКАЗ -->
+<section class="order" id="order">
+  <div class="od">
+    <div class="od-l"><h2 class="od-h" data-split>Оформить заказ</h2><p class="od-s" id="sum">Ваш торт: 1 ярус, ваниль-клубника — 4 500 RSD</p><p class="od-n">Заказы принимаем минимум за 3 дня. Предоплата 30%.</p></div>
+    <div class="od-r">
+      <form id="f" novalidate>
+        <label class="fl"><input required placeholder=" "><span>Имя*</span></label>
+        <label class="fl"><input required placeholder=" "><span>Телефон / Viber*</span></label>
+        <label class="fl dt"><input type="date" id="dt" required><span>Дата праздника*</span></label>
+        <label class="fl"><textarea rows="2" placeholder=" "></textarea><span>Повод, надпись, пожелания</span></label>
+        <button class="btn" type="submit" data-mag><span>Отправить заказ</span><i>→</i></button>
+      </form>
+      <div class="ok" id="ok" hidden><h3>Ура! 🎂</h3><p>Заказ принят. Пришлём эскиз и реквизиты для предоплаты в течение дня.</p></div>
+    </div>
+  </div>
+</section>
 </main>
-<footer>© 2026 Зефир · Нови-Сад · Демо-проект студии noise. Компания вымышленная.</footer>
 
-<script>
-const $=id=>document.getElementById(id);const S={t:1,f:0,c:'#F7B4C3',d:0};
-const FL=['ваниль-клубника','шоколад-вишня','фисташка-малина','медовик'],FP=[0,500,900,0],TP={1:4500,2:9000,3:15500},DP=[600,900,300];
-function cake(){const sh=S.c==='#6B3F35'?'#4E2C24':'#00000014';let g='<ellipse cx="150" cy="282" rx="120" ry="10" fill="#4A2C32" opacity=".12"/><rect x="40" y="268" width="220" height="10" rx="5" fill="#E9D9D4"/>';
- const T=[[50,200,70],[75,150,52],[100,100,44]];let top=268;
- for(let i=0;i<S.t;i++){const [x,w,h]=[T[i][0],300-2*T[i][0],T[i][2]];top-=h;g+=`<g class="tier"><rect x="${x}" y="${top}" width="${w}" height="${h}" rx="10" fill="${S.c}"/><rect x="${x}" y="${top+h-10}" width="${w}" height="10" rx="5" fill="${sh}"/><path d="M${x} ${top+8} ${[...Array(Math.round(w/20))].map((_,k)=>`q5 10 10 0 t10 0`).join(' ')}" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".9"/></g>`}
- if(S.d===0)g+=[0,1,2].map(k=>`<circle cx="${130+k*20}" cy="${top-8}" r="9" fill="#E23A5B"/>`).join('');
- if(S.d===1)g+=[0,1,2].map(k=>`<g transform="translate(${125+k*25} ${top-10})">${[0,72,144,216,288].map(a=>`<ellipse rx="5" ry="9" transform="rotate(${a}) translate(0 -7)" fill="#fff"/>`).join('')}<circle r="4" fill="#F6C343"/></g>`).join('');
- if(S.d===2)g+=`<text x="150" y="${top+ (S.t===1?40:30)}" text-anchor="middle" font-family="Yeseva One" font-size="20" fill="${S.c==='#6B3F35'?'#fff':'#4A2C32'}">С днём рождения!</text>`;
- $('cake').innerHTML=g;const sz=Math.max(296-(top-60),250),y0=296-sz;$('cake').setAttribute('viewBox',`${150-sz/2} ${y0} ${sz} ${sz}`);const p=TP[S.t]+FP[S.f]*S.t+DP[S.d];
- $('pr').textContent=p.toLocaleString('ru-RU')+' RSD';$('sum').textContent=`Ваш торт: ${S.t} ${S.t==1?'ярус':'яруса'}, ${FL[S.f]} — ${p.toLocaleString('ru-RU')} RSD`}
-document.querySelectorAll('[data-o]').forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const o=g.dataset.o;S[o]=o==='c'?b.dataset.v:+b.dataset.v;cake()});
-cake();
-const M=[['Морковный','#F7B4C3','p0','Крем-чиз и орехи, 1,5 кг',4200],['Ягодный','#FFF9E8','p9','Бисквит, вишня, сливки',3600],['Свадебный','#D9CCF5','p10','Мастика и живые цветы',9900],['Макарон ×12','#BFE6D6','p22','Малина, фисташка, ваниль',1800]];
-$('mn').innerHTML=M.map(([n,bg,c,d,p])=>`<div class="mi rv"><div class="im" style="background:${bg}"><img src="img/${c}.webp" alt="${n}" loading="lazy"></div><h3>${n}</h3><p>${d}</p><b>${p.toLocaleString('ru-RU')} RSD</b></div>`).join('');
-const d=new Date();d.setDate(d.getDate()+3);$('dt').min=d.toISOString().slice(0,10);
-$('f').onsubmit=e=>{e.preventDefault();let ok=true;e.target.querySelectorAll('[required]').forEach(i=>{const b=!i.value.trim();i.style.borderColor=b?'#E23A5B':'';if(b)ok=false});if(ok){e.target.style.display='none';$('ok').style.display='block'}};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-</script>
+<footer class="ft">
+  <a class="ft-big" href="#top" aria-label="Наверх">Зефир</a>
+  <div class="ft-r"><span>© 2026 Зефир · Нови-Сад</span><span>Ежедневно 9:00–19:00 · Viber / Telegram</span><span>Демо-проект студии noise. Компания вымышленная.</span></div>
+</footer>
+
+<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/SplitText.min.js"></script><script src="js/lenis.min.js"></script>
+<script src="js/kit.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
