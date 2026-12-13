@@ -35,8 +35,8 @@ function cake(what){
     if(what==='f')gsap.fromTo('#stage',{rotate:-1.5},{rotate:0,duration:.6,ease:'elastic.out(1,.3)'});
   }
   prevT=S.t;
-  const o={v:shown};gsap.to(o,{v:p,duration:reduce||!what?0:.7,ease:'power3.out',onUpdate:()=>{$('#pr').textContent=fmt(o.v);$('#stp').textContent=fmt(o.v)+' RSD'}});shown=p;
-  $('#sum').textContent=`Ваш торт: ${S.t} ${S.t==1?'ярус':'яруса'}, ${FL[S.f]} — ${fmt(p)} RSD`;
+  const o={v:shown};gsap.to(o,{v:p,duration:reduce||!what?0:.7,ease:'power3.out',onUpdate:()=>{$('#pr').textContent=fmt(o.v);$('#stp').textContent=fmt(o.v)+' ₽'}});shown=p;
+  $('#sum').textContent=`Ваш торт: ${S.t} ${S.t==1?'ярус':'яруса'}, ${FL[S.f]} — ${fmt(p)} ₽`;
 }
 $$('[data-o]').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.classList.contains('on'))return;
   g.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const o=g.dataset.o;S[o]=o==='c'?b.dataset.v:+b.dataset.v;cake(o)}));
@@ -44,7 +44,7 @@ cake();
 
 /* ---------- меню ---------- */
 const M=[['Морковный','p0','Крем-чиз и орехи, 1,5 кг',4200],['Конфетти','p9','Бисквит, вишня, сливки',3600],['Праздничный','p10','Мастика и живые цветы',9900],['Макарон ×12','p22','Малина, фисташка, ваниль',1800]];
-$('#mn').innerHTML=M.map(([n,c,d,p])=>`<article class="mi" data-cur="В заказ"><div class="im"><img src="img/${c}.webp" alt="${n}" loading="lazy"></div><h3>${n}</h3><p>${d}</p><b>${fmt(p)} RSD</b></article>`).join('');
+$('#mn').innerHTML=M.map(([n,c,d,p])=>`<article class="mi" data-cur="В заказ"><div class="im"><img src="img/${c}.webp" alt="${n}" loading="lazy"></div><h3>${n}</h3><p>${d}</p><b>${fmt(p)} ₽</b></article>`).join('');
 $$('.mi').forEach((m,i)=>m.addEventListener('click',()=>{$('#f textarea').value=`Хочу «${M[i][0]}»`;$('#f textarea').dispatchEvent(new Event('input'));Kit.scrollTo($('#order'))}));
 if(fine)$$('.mi').forEach(m=>{const rx=gsap.quickTo(m,'rotationX',{duration:.5}),ry=gsap.quickTo(m,'rotationY',{duration:.5});
   m.addEventListener('mousemove',e=>{const r=m.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*16);rx(-((e.clientY-r.top)/r.height-.5)*16)});
